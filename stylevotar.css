@@ -1,0 +1,51 @@
+/* stylevotar.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #c3cfe2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin-top: 40px;
+    color: #2a4d69;
+    text-align: center;
+}
+
+button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #4a90e2, #357ABD);
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 6px rgba(53, 122, 189, 0.4);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #357ABD, #2a5f9e);
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(53, 122, 189, 0.6);
+}
+
+#resultados {
+    background-color: #e9f5db;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #2e4600;
+    width: 300px;
+    text-align: left;
+}
