@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Detalle Carro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+  <% if (!carro) { %>
+    <div class="alert alert-danger">Carro no encontrado</div>
+  <% } else { %>
+    <h1 class="text-info mb-4">Detalle del Carro</h1>
+    <ul class="list-group">
+      <li class="list-group-item"><b>ID:</b> <%= carro.id %></li>
+      <li class="list-group-item"><b>Marca:</b> <%= carro.marca %></li>
+    </ul>
+  <% } %>
+  <a href="/carros" class="btn btn-link mt-3">Volver</a>
+</body>
+</html>
